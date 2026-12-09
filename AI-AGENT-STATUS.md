@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** No source files detected (meta/docs only)
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** feat: add apt/dpkg fallback to package wrapper (Debian-family support) (68 seconds ago)
-- **Working tree:** clean
+- **Last commit:** docs: add AI-AGENT-STATUS.md (generated component status + agent rules) (52 minutes ago)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
