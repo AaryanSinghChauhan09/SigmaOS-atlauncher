@@ -1,6 +1,6 @@
 ---
 name: sigmaos-atlauncher-maintenance
-description: Maintain SigmaOS-atlauncher (system): SigmaOS integration for ATLauncher: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-atlauncher (system): SigmaOS integration for ATLauncher: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-atlauncher Maintenance & Parity Skill
