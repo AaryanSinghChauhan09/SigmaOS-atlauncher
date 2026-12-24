@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-atlauncher` code, tests, manifests, o
 |-------|-------|
 | **Name** | `SigmaOS-atlauncher` |
 | **Kebab** | `atlauncher` |
-| **Description** | SigmaOS integration for ATLauncher: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for ATLauncher: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

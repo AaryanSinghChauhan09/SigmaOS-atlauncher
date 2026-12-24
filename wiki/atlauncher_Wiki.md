@@ -1,6 +1,6 @@
 # SigmaOS-atlauncher Component Wiki
 
-SigmaOS integration for ATLauncher: package management, config deployment, and CLI helpers.
+Integration for ATLauncher: package management, config deployment, and CLI helpers.
 
 ## Overview
 
